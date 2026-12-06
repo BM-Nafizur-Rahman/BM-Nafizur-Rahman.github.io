@@ -22,7 +22,7 @@ window.DATA = {
       "I'm always keen to learn new technologies, work with other people and take on new challenges."
     ],
     badgeText: "BRAC UNIVERSITY • COMPUTER SCIENCE • ",
-    photo: "images/photo.png",
+    photo: "photo.png",
     email: "b.m.nafiz.r10@gmail.com",
     contactHeadline: "Let's build something together.",
     contactText: "Have a question, an idea or an opportunity? My inbox is open."
