@@ -159,6 +159,18 @@
       return '<div class="row"><div class="ico pop">' + icon(o.icon || "groups") + '</div><div class="t">' + esc(o.text) + "</div>" + sample(o) + "</div>";
     }).join("") + "</div>");
 
+  /* ---------- Family Gallery ---------- */
+  var familyPhotos = Array.isArray(D.familyGallery) ? D.familyGallery : [];
+  add("family", "Family", head("Family moments", "A little piece of home", "The people and moments that make every memory special.") +
+    (has(familyPhotos)
+      ? '<div class="family-gallery">' + familyPhotos.map(function (f) {
+          return '<a class="family-photo" href="' + esc(safe(f.image)) + '"' + ext(f.image) + ' aria-label="Open ' + esc(f.alt || f.caption || "family photo") + '">' +
+            '<img src="' + esc(safe(f.image)) + '" alt="' + esc(f.alt || f.caption || "Family memory") + '" loading="lazy">' +
+            '<span class="family-photo-caption">' + (f.date ? '<small>' + esc(f.date) + '</small>' : '') +
+            (f.caption ? '<strong>' + esc(f.caption) + '</strong>' : '') + '</span></a>';
+        }).join("") + '</div>'
+      : '<div class="family-empty card"><div class="family-empty-icon">' + icon("photo_library") + '</div><div><h3>Your family memories belong here.</h3><p>Add your favourite family photos to the <code>family/</code> folder in this repository, then list their paths and captions in <code>data.js</code> under <code>familyGallery</code>.</p></div></div>'));
+
   /* ---------- Hobbies ---------- */
   if (has(D.hobbies)) add("hobbies", "Hobbies", head("Off the keyboard", "Hobbies") +
     '<div class="grid">' + D.hobbies.map(function (h) {
