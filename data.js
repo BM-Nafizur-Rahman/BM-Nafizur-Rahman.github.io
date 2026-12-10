@@ -175,6 +175,9 @@ window.DATA = {
     { text: "Volunteering or community work", icon: "volunteer_activism", sample: true }
   ],
 
+  /* Family gallery: add image paths (e.g. "family/photo-1.jpg"), captions and dates here. */
+  familyGallery: [],
+
   hobbies: [
     { title: "Movies & Series", icon: "movie", description: "Write a line about what you watch.", genres: ["Thriller", "Sci-Fi"], links: [], sample: true },
     { title: "Video Games", icon: "sports_esports", description: "Write a line about what you play.", genres: ["Action", "RPG"], links: [], sample: true },
